@@ -1,0 +1,6 @@
+Teste les 2 produits interactifs en direct sur ton téléphone (sans inscription) :
+
+🍽️ Tester Mijote (Cuisine) : https://labo-aicreator.netlify.app/apps/mijote/index.html?from=labo
+💚 Tester SOLDE. (Budget · inclus dans le cours) : https://labo-aicreator.netlify.app/apps/solde/index.html?from=labo
+
+👉 Accéder au Labo complet : https://labo-aicreator.netlify.app

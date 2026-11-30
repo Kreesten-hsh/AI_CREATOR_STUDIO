@@ -23,5 +23,21 @@ Ce dossier regroupe l'ensemble des applications de démonstration autonomes (`in
   node demos/tiktok-carousel-v1/render_carousel.mjs
   ```
 
-> **Note concernant la page de vente du cours** : la page de vente Chariow ([`public/demos/chariow-sales-page.html`](../public/demos/chariow-sales-page.html)) reste volontairement dans `public/demos/` car elle est servie en statique par Vite (`/demos/chariow-sales-page.html`) et exportée par `npm run generate:sales-page`.
+> **Note concernant la page de vente du cours** : la page de vente Chariow historique ([`public/demos/chariow-sales-page.html`](../public/demos/chariow-sales-page.html)) reste dans `public/demos/` pour le service statique Vite (`/demos/chariow-sales-page.html`) et `npm run generate:sales-page`.
+
+## 3. Labo Interactif (`demos/labo/`)
+
+Hub autonome déployé sur `https://labo-aicreator.netlify.app` (lien de bio TikTok, zéro prix affiché) permettant de tester deux produits interactifs sans inscription :
+
+- [`demos/labo/index.html`](labo/index.html) : page d'accueil mobile-first avec bouton principal `#chariow-cta` vers `https://aicreastudio.mychariow.store/prd_mnk5kr0q` et lien WhatsApp cliquable (`#labo-wa-link`).
+- `demos/labo/apps/mijote/` & `demos/labo/apps/solde/` : copies autonomes de **Mijote** et **SOLDE.** avec déverrouillage direct via `?from=labo`, bouton retour `← Labo`, et dégagement mobile (`html.from-labo`) au-dessus du badge `Powered by Netlify`.
+
+## 4. Kit Chariow V2 (`demos/chariow-v2/`)
+
+Pipeline de génération des livrables Chariow mobile-first `@2x` pour la fiche [`prd_mnk5kr0q`](https://aicreastudio.mychariow.store/prd_mnk5kr0q) :
+
+- [`demos/chariow-v2/build_chariow_v2.mjs`](chariow-v2/build_chariow_v2.mjs) : script de build (`--pdf-only` supporté) qui capture `SOLDE.` (`assets/solde-{desktop,mobile}-v2.png`), exporte la couverture [`00-couverture-ai-creator-studio.png`](chariow-v2/00-couverture-ai-creator-studio.png) (`1404×520 px`) et les **7 tranches `@2x`** (`840 px` de large, `01-hero-et-plateforme.png` à `07-tarif-support-conclusion.png`), compile [`Guide-Acces-AI-CREATOR-Studio.pdf`](chariow-v2/Guide-Acces-AI-CREATOR-Studio.pdf) (**10 pages A4** : Page 1 d'aperçu public et Page 10 privée isolée), et génère [`bloc-natif-a-coller.txt`](chariow-v2/bloc-natif-a-coller.txt) + [`bloc-natif-whatsapp-a-coller.txt`](chariow-v2/bloc-natif-whatsapp-a-coller.txt).
+  ```bash
+  node demos/chariow-v2/build_chariow_v2.mjs
+  ```
 

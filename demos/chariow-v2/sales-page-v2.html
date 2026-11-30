@@ -1,0 +1,1641 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI CREATOR Studio · Page de Vente Chariow HD Mobile-First</title>
+  <script>
+    (function () {
+      if (new URLSearchParams(window.location.search).get('export') === '1') {
+        document.documentElement.classList.add('is-export');
+      }
+    })();
+  </script>
+  <style>
+    @font-face {
+      font-family: 'Instrument Serif';
+      font-style: normal;
+      font-weight: 400;
+      font-display: block;
+      src: url('/public/fonts/InstrumentSerif-Regular.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Instrument Serif';
+      font-style: italic;
+      font-weight: 400;
+      font-display: block;
+      src: url('/public/fonts/InstrumentSerif-Italic.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Plus Jakarta Sans';
+      font-style: normal;
+      font-weight: 400 800;
+      font-display: block;
+      src: url('/public/fonts/PlusJakartaSans-latin-ext.woff2') format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4;
+    }
+    @font-face {
+      font-family: 'Plus Jakarta Sans';
+      font-style: normal;
+      font-weight: 400 800;
+      font-display: block;
+      src: url('/public/fonts/PlusJakartaSans-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122;
+    }
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 400 500;
+      font-display: block;
+      src: url('/public/fonts/JetBrainsMono-Regular.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 700;
+      font-display: block;
+      src: url('/public/fonts/JetBrainsMono-Bold.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Caveat';
+      font-style: normal;
+      font-weight: 700;
+      font-display: block;
+      src: url('/public/fonts/Caveat-700-latin-ext.woff2') format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4;
+    }
+    @font-face {
+      font-family: 'Caveat';
+      font-style: normal;
+      font-weight: 700;
+      font-display: block;
+      src: url('/public/fonts/Caveat-700-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122;
+    }
+
+    :root {
+      --red: #B63131;
+      --cream: #FAF6F0;
+      --pale-pink: #F7E0E2;
+      --dusty-pink: #E6A0A8;
+      --surface: #FFFDFC;
+      --ink: #171313;
+
+      --font-serif: 'Instrument Serif', Georgia, serif;
+      --font-hand: 'Caveat', cursive;
+      --font-mono: 'JetBrains Mono', monospace;
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #E9E2D8;
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 18px;
+      line-height: 1.48;
+      padding: 24px 12px 64px;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: geometricPrecision;
+    }
+
+    html.is-export body {
+      background: var(--pale-pink);
+      padding: 0;
+      margin: 0;
+    }
+
+    /* Mobile-first 420px CSS column rendered @2x (840px native PNG).
+       On a 390px phone inside Chariow (358px container), scale is 0.852x (2.35x Retina):
+       18px CSS body text renders at 15.3px actual phone size (no pinch-to-zoom). */
+    #sales-column {
+      width: 420px;
+      max-width: 420px;
+      margin: 0 auto;
+      background: var(--pale-pink);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    #sales-column > section[data-slice] {
+      width: 420px;
+      padding: 12px;
+      background: var(--pale-pink);
+      position: relative;
+      display: block;
+      overflow: hidden;
+    }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      line-height: 1.38;
+    }
+
+    .text-red {
+      color: var(--red);
+    }
+
+    .text-red-italic {
+      color: var(--red);
+      font-style: italic;
+    }
+
+    .card-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    /* ===================================================================== */
+    /* VISUEL 01 : HERO BORDEAUX + APERCU PLATEFORME                         */
+    /* ===================================================================== */
+    .hero-card {
+      background: var(--red);
+      color: var(--cream);
+      padding: 26px 22px 24px;
+      border-radius: 6px;
+    }
+
+    .hero-card .eyebrow {
+      color: rgba(250, 246, 240, 0.94);
+      margin-bottom: 12px;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 44px;
+      line-height: 1.0;
+      letter-spacing: -0.02em;
+      color: var(--cream);
+    }
+
+    .hero-access-note {
+      margin-top: 15px;
+      padding: 12px 14px;
+      border-radius: 6px;
+      background: rgba(23, 19, 19, 0.2);
+      border: 1px solid rgba(250, 246, 240, 0.32);
+      font-size: 16.5px;
+      font-weight: 600;
+      line-height: 1.42;
+      color: var(--cream);
+    }
+
+    .hero-copy {
+      margin-top: 16px;
+      font-size: 18.5px;
+      line-height: 1.48;
+      color: rgba(250, 246, 240, 0.97);
+    }
+
+    .hero-copy p + p {
+      margin-top: 12px;
+    }
+
+    .hero-rule {
+      border: 0;
+      border-top: 1px solid rgba(250, 246, 240, 0.38);
+      margin: 20px 0 14px;
+    }
+
+    .hero-closing {
+      font-family: var(--font-hand);
+      font-weight: 700;
+      font-size: 35px;
+      line-height: 1.02;
+      color: var(--cream);
+    }
+
+    .hero-subclosing {
+      display: block;
+      margin-top: 8px;
+      font-family: var(--font-sans);
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.38;
+      color: rgba(250, 246, 240, 0.97);
+    }
+
+    .platform-wrap {
+      padding: 12px 4px 6px;
+      text-align: center;
+      color: var(--ink);
+    }
+
+    .platform-wrap .eyebrow {
+      color: rgba(23, 19, 19, 0.88);
+    }
+
+    .platform-title {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 40px;
+      line-height: 1.0;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-top: 8px;
+    }
+
+    .platform-hand {
+      font-family: var(--font-hand);
+      font-weight: 700;
+      font-size: 34px;
+      line-height: 1.05;
+      color: var(--red);
+      margin-top: 4px;
+    }
+
+    .mockup-stage {
+      position: relative;
+      margin-top: 12px;
+      padding: 14px 0 8px;
+    }
+
+    .macbook-wrap {
+      width: 318px;
+      margin: 0 0 26px 8px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .macbook-lid {
+      background: #1B1717;
+      border-radius: 12px 12px 3px 3px;
+      padding: 7px 7px 5px;
+      box-shadow: 0 12px 26px rgba(23, 19, 19, 0.16);
+      position: relative;
+    }
+
+    .macbook-notch {
+      position: absolute;
+      top: 7px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 38px;
+      height: 6px;
+      background: #1B1717;
+      border-radius: 0 0 4px 4px;
+      z-index: 5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .macbook-cam {
+      width: 3px;
+      height: 3px;
+      border-radius: 50%;
+      background: #463E3E;
+    }
+
+    .macbook-screen {
+      background: var(--cream);
+      border-radius: 5px;
+      overflow: hidden;
+      text-align: left;
+      border: 1px solid #312B2B;
+    }
+
+    .macbook-screen-img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .macbook-base {
+      width: 334px;
+      margin-left: -8px;
+      height: 10px;
+      background: linear-gradient(180deg, #DBD5CE 0%, #B7B0A8 100%);
+      border-radius: 0 0 8px 8px;
+      border-top: 1px solid #8E867E;
+    }
+
+    .macbook-thumb {
+      width: 54px;
+      height: 4px;
+      background: #9B938B;
+      border-radius: 0 0 4px 4px;
+      margin: 0 auto;
+    }
+
+    .studio-iphone-img {
+      width: 124px;
+      height: auto;
+      display: block;
+      position: absolute;
+      right: 2px;
+      bottom: 2px;
+      z-index: 4;
+      border-radius: 20px;
+      box-shadow: -8px 12px 26px rgba(23, 19, 19, 0.28);
+    }
+
+    .platform-bottom {
+      margin-top: 14px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .hard-pill {
+      background: var(--surface);
+      border: 2px solid var(--ink);
+      color: var(--ink);
+      font-size: 15.5px;
+      font-weight: 700;
+      padding: 9px 15px;
+      border-radius: 999px;
+      box-shadow: 3px 3px 0 var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      line-height: 1.25;
+    }
+
+    .hard-pill-check {
+      color: var(--red);
+      font-weight: 800;
+    }
+
+    /* ===================================================================== */
+    /* VISUEL 02 : PROGRAMME JOUR PAR JOUR (100 % FACELESS)                  */
+    /* ===================================================================== */
+    .program-card {
+      background: var(--surface);
+      color: var(--ink);
+      padding: 26px 20px;
+      border-radius: 6px;
+    }
+
+    .program-card .eyebrow {
+      color: var(--red);
+    }
+
+    .program-title {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 42px;
+      line-height: 1.0;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-top: 8px;
+    }
+
+    .program-lead {
+      margin-top: 12px;
+      font-size: 18px;
+      line-height: 1.46;
+      color: rgba(23, 19, 19, 0.86);
+    }
+
+    .day-list {
+      list-style: none;
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .day-item {
+      background: var(--cream);
+      border: 1px solid rgba(182, 49, 49, 0.18);
+      border-left: 4px solid var(--red);
+      border-radius: 6px;
+      padding: 18px 16px;
+    }
+
+    .day-meta {
+      font-family: var(--font-mono);
+      font-size: 11.2px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--red);
+      line-height: 1.42;
+    }
+
+    .nowrap {
+      white-space: nowrap;
+    }
+
+    .day-heading {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 31px;
+      line-height: 1.05;
+      color: var(--ink);
+      margin-top: 5px;
+    }
+
+    .day-desc {
+      margin-top: 8px;
+      font-size: 18px;
+      line-height: 1.46;
+      color: rgba(23, 19, 19, 0.9);
+    }
+
+    .pillars-card {
+      background: var(--cream);
+      color: var(--ink);
+      padding: 24px 20px;
+      border-radius: 6px;
+    }
+
+    .pillars-intro {
+      font-size: 18.5px;
+      line-height: 1.45;
+      color: var(--ink);
+      margin-bottom: 14px;
+    }
+
+    .anaphora-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .anaphora-line {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 36px;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .pillars-closing {
+      margin-top: 16px;
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.44;
+      color: var(--ink);
+    }
+
+    /* ===================================================================== */
+    /* VISUEL 03 : VITRINE 2 DEMOS REELLES (MIJOTE + SOLDE.) PLEINE LARGEUR  */
+    /* ===================================================================== */
+    .showcase-card {
+      background: var(--cream);
+      color: var(--ink);
+      padding: 26px 20px 24px;
+      border-radius: 6px;
+    }
+
+    .showcase-card .eyebrow {
+      color: var(--red);
+    }
+
+    .showcase-title {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 42px;
+      line-height: 1.0;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-top: 8px;
+    }
+
+    .showcase-sub {
+      margin-top: 10px;
+      font-size: 18px;
+      line-height: 1.46;
+      color: rgba(23, 19, 19, 0.86);
+    }
+
+    .demos-stack {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .demo-mini-card {
+      background: var(--surface);
+      border: 1px solid rgba(23, 19, 19, 0.12);
+      border-radius: 8px;
+      padding: 18px 18px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .demo-mini-tags {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 7px;
+      margin-bottom: 12px;
+    }
+
+    .mini-tag {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: var(--cream);
+      color: var(--ink);
+    }
+
+    .mini-tag--red {
+      background: var(--pale-pink);
+      color: var(--red);
+    }
+
+    .demo-mini-phone {
+      width: 188px;
+      height: auto;
+      display: block;
+      margin: 2px auto 14px;
+    }
+
+    .demo-mini-name {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 36px;
+      line-height: 1.02;
+      color: var(--ink);
+    }
+
+    .demo-mini-desc {
+      margin-top: 8px;
+      font-size: 18px;
+      line-height: 1.44;
+      color: rgba(23, 19, 19, 0.88);
+    }
+
+    .showcase-cta-banner {
+      margin-top: 18px;
+      background: var(--red);
+      color: var(--cream);
+      border-radius: 6px;
+      padding: 16px 18px;
+      text-align: center;
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.38;
+    }
+
+    /* ===================================================================== */
+    /* VISUEL 04 : CE QUE TU RECOIS (CARTE DEDIEE HAUTE LISIBILITE)          */
+    /* ===================================================================== */
+    .included-card {
+      background: var(--surface);
+      color: var(--ink);
+      padding: 26px 20px;
+      border-radius: 6px;
+    }
+
+    .included-card .eyebrow {
+      color: var(--red);
+    }
+
+    .included-heading {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 42px;
+      line-height: 1.0;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-top: 8px;
+      margin-bottom: 12px;
+    }
+
+    .included-list {
+      list-style: none;
+    }
+
+    .included-row {
+      border-bottom: 1px solid rgba(182, 49, 49, 0.16);
+      padding: 13px 0;
+      display: flex;
+      gap: 12px;
+      align-items: baseline;
+    }
+
+    .included-row:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .included-num {
+      font-family: var(--font-serif);
+      font-size: 28px;
+      line-height: 1;
+      color: var(--red);
+      min-width: 28px;
+      flex-shrink: 0;
+    }
+
+    .included-title {
+      display: block;
+      font-size: 18.5px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+
+    .included-desc {
+      display: block;
+      margin-top: 4px;
+      font-size: 17.5px;
+      line-height: 1.42;
+      color: rgba(23, 19, 19, 0.86);
+    }
+
+    /* ===================================================================== */
+    /* VISUEL 05 : AVANT / APRES SOLDE. (VISUEL DEDIE HD)                    */
+    /* ===================================================================== */
+    .ba-wrap {
+      padding: 14px 8px 10px;
+      color: var(--ink);
+    }
+
+    .ba-wrap .eyebrow {
+      color: var(--red);
+    }
+
+    .ba-title {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 40px;
+      line-height: 1.0;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-top: 6px;
+    }
+
+    .ba-intro {
+      font-size: 18px;
+      line-height: 1.44;
+      color: var(--ink);
+      margin-top: 10px;
+      margin-bottom: 16px;
+    }
+
+    .ba-label {
+      font-family: var(--font-mono);
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--red);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .ba-caption {
+      font-size: 17.5px;
+      line-height: 1.44;
+      color: rgba(23, 19, 19, 0.9);
+      margin-top: 10px;
+    }
+
+    .ba-transition {
+      font-family: var(--font-hand);
+      font-weight: 700;
+      font-size: 36px;
+      line-height: 1.02;
+      color: var(--red);
+      margin: 18px 0 8px;
+    }
+
+    .solde-stage {
+      position: relative;
+      margin-top: 4px;
+      padding: 8px 0 6px;
+    }
+
+    .solde-macbook {
+      width: 314px;
+      margin: 0 0 22px 6px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .solde-mac-lid {
+      background: #1B1717;
+      border-radius: 11px 11px 3px 3px;
+      padding: 6px 6px 5px;
+      box-shadow: 0 12px 24px rgba(23, 19, 19, 0.16);
+      position: relative;
+    }
+
+    .solde-mac-screen {
+      background: #0C2A23;
+      border-radius: 5px;
+      overflow: hidden;
+      border: 1px solid #312B2B;
+    }
+
+    .solde-mac-screen > img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .pdf-pc-viewer {
+      background: #3F3F46;
+    }
+
+    .pdf-pc-bar {
+      background: #27272A;
+      color: #E4E4E7;
+      font-family: var(--font-mono);
+      font-size: 7.5px;
+      padding: 4px 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #18181B;
+    }
+
+    .pdf-pc-sheet {
+      padding: 8px 24px 6px;
+      max-height: 168px;
+      overflow: hidden;
+      background: #52525B;
+    }
+
+    .pdf-pc-sheet img {
+      display: block;
+      width: 100%;
+      height: auto;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    }
+
+    .solde-mac-base {
+      width: 330px;
+      margin-left: -8px;
+      height: 9px;
+      background: linear-gradient(180deg, #DBD5CE 0%, #B7B0A8 100%);
+      border-radius: 0 0 7px 7px;
+      border-top: 1px solid #8E867E;
+    }
+
+    .solde-mac-thumb {
+      width: 52px;
+      height: 4px;
+      background: #9B938B;
+      border-radius: 0 0 4px 4px;
+      margin: 0 auto;
+    }
+
+    .phone-frame {
+      width: 122px;
+      background: #1B1717;
+      border-radius: 20px;
+      padding: 4px;
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      z-index: 4;
+      box-shadow: -8px 12px 24px rgba(23, 19, 19, 0.28);
+      border: 1.5px solid #3A3434;
+    }
+
+    .phone-screen {
+      border-radius: 17px;
+      overflow: hidden;
+      background: #071D18;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .phone-status {
+      height: 16px;
+      padding: 0 9px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--font-sans);
+      font-size: 6.5px;
+      font-weight: 700;
+      color: #FFFFFF;
+      position: relative;
+    }
+
+    .phone-island {
+      width: 34px;
+      height: 9px;
+      background: #000000;
+      border-radius: 999px;
+      position: absolute;
+      left: 50%;
+      top: 3.5px;
+      transform: translateX(-50%);
+    }
+
+    .phone-screen--pdf {
+      background: #52525B;
+    }
+
+    .phone-screen--pdf .phone-status {
+      background: #27272A;
+    }
+
+    .phone-pdf-meta {
+      background: #3F3F46;
+      color: #E4E4E7;
+      font-family: var(--font-mono);
+      font-size: 6px;
+      text-align: center;
+      padding: 3px 5px;
+      border-bottom: 1px solid #27272A;
+    }
+
+    .phone-pdf-page {
+      padding: 7px 7px 9px;
+    }
+
+    .phone-pdf-page img,
+    .phone-app-img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* ===================================================================== */
+    /* VISUEL 06 : POUR QUI + FAQ ENRICHIE                                   */
+    /* ===================================================================== */
+    .fit-card {
+      background: var(--surface);
+      color: var(--ink);
+      padding: 26px 20px;
+      border-radius: 6px;
+    }
+
+    .fit-title {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 40px;
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    .fit-subtitle {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 34px;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-top: 18px;
+      margin-bottom: 8px;
+      padding-top: 16px;
+      border-top: 1px solid var(--pale-pink);
+    }
+
+    .fit-list {
+      list-style: none;
+    }
+
+    .fit-item {
+      border-bottom: 1px solid var(--pale-pink);
+      padding: 11px 0;
+      display: flex;
+      gap: 10px;
+      font-size: 18px;
+      line-height: 1.44;
+      color: var(--ink);
+    }
+
+    .fit-item:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .fit-dash {
+      color: var(--red);
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .faq-card {
+      background: var(--cream);
+      color: var(--ink);
+      padding: 26px 20px;
+      border-radius: 6px;
+    }
+
+    .faq-card .eyebrow {
+      color: var(--red);
+    }
+
+    .faq-list {
+      margin-top: 8px;
+    }
+
+    .faq-item {
+      padding: 13px 0;
+      border-bottom: 1px solid rgba(182, 49, 49, 0.16);
+    }
+
+    .faq-item:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .faq-q {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 27.5px;
+      line-height: 1.08;
+      letter-spacing: -0.015em;
+      color: var(--red);
+      margin-bottom: 6px;
+    }
+
+    .faq-a {
+      font-size: 18px;
+      line-height: 1.44;
+      color: var(--ink);
+    }
+
+    /* ===================================================================== */
+    /* VISUEL 07 : OFFRE 14 900 FCFA + SUPPORT 7 JOURS + CONCLUSION          */
+    /* ===================================================================== */
+    .offer-card {
+      background: var(--red);
+      color: var(--cream);
+      padding: 28px 22px;
+      border-radius: 6px;
+    }
+
+    .offer-card .eyebrow {
+      color: rgba(250, 246, 240, 0.94);
+    }
+
+    .offer-intro {
+      font-size: 19px;
+      color: rgba(250, 246, 240, 0.97);
+      margin-top: 10px;
+    }
+
+    .price-old-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .price-old {
+      text-decoration: line-through;
+      font-family: var(--font-serif);
+      font-size: 31px;
+      color: rgba(250, 246, 240, 0.76);
+    }
+
+    .price-badge {
+      background: var(--cream);
+      color: var(--red);
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+
+    .price-main {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 68px;
+      line-height: 0.96;
+      letter-spacing: -0.02em;
+      color: var(--cream);
+      margin-top: 6px;
+    }
+
+    .offer-auto-note {
+      margin-top: 14px;
+      font-size: 18.5px;
+      font-weight: 700;
+      line-height: 1.42;
+      color: var(--cream);
+    }
+
+    .offer-pay {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(250, 246, 240, 0.38);
+      font-size: 18px;
+      line-height: 1.46;
+      color: rgba(250, 246, 240, 0.97);
+    }
+
+    .offer-country-note {
+      margin-top: 12px;
+      font-size: 16.5px;
+      line-height: 1.44;
+      color: rgba(250, 246, 240, 0.92);
+    }
+
+    .guarantee-card {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1.5px solid rgba(182, 49, 49, 0.25);
+      border-radius: 6px;
+      padding: 26px 20px;
+    }
+
+    .guarantee-card .eyebrow {
+      color: var(--red);
+    }
+
+    .guarantee-title {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 36px;
+      line-height: 1.04;
+      color: var(--ink);
+      margin-top: 6px;
+    }
+
+    .guarantee-copy {
+      margin-top: 10px;
+      font-size: 18px;
+      line-height: 1.46;
+      color: rgba(23, 19, 19, 0.9);
+    }
+
+    .guarantee-wa {
+      margin-top: 14px;
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--red);
+      background: var(--cream);
+      padding: 8px 11px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    .guarantee-wa-cta {
+      margin-top: 10px;
+      font-size: 16.5px;
+      font-weight: 700;
+      line-height: 1.38;
+      color: var(--red);
+    }
+
+    .closing-card {
+      background: var(--cream);
+      color: var(--ink);
+      padding: 26px 20px 24px;
+      border-radius: 6px;
+    }
+
+    .closing-title {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 42px;
+      line-height: 1.0;
+      letter-spacing: -0.02em;
+      color: var(--red);
+    }
+
+    .closing-lead {
+      font-size: 18.5px;
+      line-height: 1.46;
+      color: var(--ink);
+      margin-top: 14px;
+    }
+
+    .closing-beats {
+      margin-top: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 18.5px;
+      font-weight: 700;
+      line-height: 1.4;
+      color: var(--ink);
+    }
+
+    .closing-sign {
+      margin-top: 18px;
+      font-family: var(--font-hand);
+      font-weight: 700;
+      font-size: 34px;
+      line-height: 1.05;
+      color: var(--red);
+      white-space: nowrap;
+    }
+
+    .closing-brand {
+      margin-top: 8px;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(23, 19, 19, 0.74);
+    }
+  </style>
+</head>
+<body>
+  <main id="sales-column">
+    <!-- =================================================================== -->
+    <!-- VISUEL 01 : HERO BORDEAUX + APERCU PLATEFORME                       -->
+    <!-- =================================================================== -->
+    <section data-slice="01-hero-et-plateforme">
+      <div class="card-stack">
+        <div class="hero-card">
+          <div class="eyebrow">AI CREATOR STUDIO · LE MINI-COURS INTERACTIF</div>
+          <h1 class="hero-title">
+            Crée le produit digital interactif que ton audience a hâte d'acheter.
+          </h1>
+
+          <div class="hero-access-note">
+            Accès envoyé automatiquement 24h/24 avec ton code personnel à 6 chiffres juste après paiement.
+          </div>
+
+          <div class="hero-copy">
+            <p>
+              Étape par étape et à ton rythme, AI CREATOR Studio te guide pour concevoir, tester et préparer la livraison de ton produit digital interactif avec Claude (même sans abonnement), sans savoir coder.
+            </p>
+            <p>
+              De quoi sortir du lot face aux produits génériques qui se ressemblent tous.
+            </p>
+          </div>
+
+          <hr class="hero-rule" />
+
+          <p class="hero-closing">
+            un outil que tes clients utilisent vraiment
+            <span class="hero-subclosing">(et sont prêts à payer pour avoir !)</span>
+          </p>
+        </div>
+
+        <div class="platform-wrap">
+          <div class="eyebrow">À L'INTÉRIEUR D'AI CREATOR STUDIO</div>
+          <h2 class="platform-title">
+            Ouvre-le et sache exactement quoi faire aujourd'hui
+          </h2>
+          <p class="platform-hand">fini de deviner</p>
+
+          <div class="mockup-stage">
+            <div class="macbook-wrap">
+              <div class="macbook-lid">
+                <div class="macbook-notch" aria-hidden="true"><span class="macbook-cam"></span></div>
+                <div class="macbook-screen">
+                  <img
+                    class="macbook-screen-img"
+                    src="/public/demos/assets/platform-home-real.png"
+                    alt="Écran d'accueil réel d'AI CREATOR Studio sur ordinateur"
+                  />
+                </div>
+              </div>
+              <div class="macbook-base"><div class="macbook-thumb"></div></div>
+            </div>
+
+            <img
+              class="studio-iphone-img"
+              src="/public/demos/assets/iphone-studio-lesson.png"
+              alt="Aperçu mobile réel de la Leçon 01 sur iPhone"
+            />
+          </div>
+
+          <div class="platform-bottom">
+            <div class="hard-pill">
+              <span class="hard-pill-check" aria-hidden="true">✓</span>
+              <span>Prompts prêts à copier et checklists incluses</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- VISUEL 02 : PROGRAMME JOUR PAR JOUR (FACELESS)                      -->
+    <!-- =================================================================== -->
+    <section data-slice="02-methode-3-jours">
+      <div class="card-stack">
+        <div class="program-card">
+          <div class="eyebrow">LA MÉTHODE · 3 MODULES · 7 LEÇONS · <span class="nowrap">~3&nbsp;H&nbsp;15</span></div>
+          <h2 class="program-title">
+            Ce que tu construis, <span class="text-red">jour par jour</span>
+          </h2>
+          <p class="program-lead">
+            Un parcours guidé en 3 journées pratiques pour passer d'une simple idée ou d'un document existant à un produit interactif publié et prêt à livrer.
+          </p>
+
+          <ol class="day-list">
+            <li class="day-item">
+              <div class="day-meta">Jour 1 · Module 01 : CHOISIR · <span class="nowrap">Leçons 1 &amp; 2</span></div>
+              <h3 class="day-heading">Cadrer ton idée et choisir la bonne interaction</h3>
+              <p class="day-desc">
+                Transformer une simple idée ou un document existant en plan de produit clair, même en partant de zéro, avec les règles pour ne rien perdre de ton savoir.
+              </p>
+            </li>
+
+            <li class="day-item">
+              <div class="day-meta">Jour 2 · Module 02 : CRÉER · <span class="nowrap">Leçons 3, 4 &amp; 5</span></div>
+              <h3 class="day-heading">Designer, générer et tester avec Claude</h3>
+              <p class="day-desc">
+                Définir une direction artistique propre à ta marque, installer le pack design inclus, créer ton produit étape par étape avec Claude Free (sans abonnement payant) et suivre le démontage complet de SOLDE.
+              </p>
+            </li>
+
+            <li class="day-item">
+              <div class="day-meta">Jour 3 · Module 03 : PUBLIER &amp; LIVRER · <span class="nowrap">Leçons 6 &amp; 7</span></div>
+              <h3 class="day-heading">Mettre en ligne et encaisser proprement</h3>
+              <p class="day-desc">
+                Mise en ligne gratuite en quelques clics, ajout du verrou d'accès par code, création de ton guide d'accès client et configuration de la livraison sur Chariow.
+              </p>
+            </li>
+          </ol>
+        </div>
+
+        <div class="pillars-card">
+          <p class="pillars-intro">
+            Chaque leçon vise ce que tes clients attendent d'un produit digital moderne :
+          </p>
+          <div class="anaphora-list">
+            <div class="anaphora-line">
+              De la <span class="text-red-italic">simplicité.</span>
+            </div>
+            <div class="anaphora-line">
+              De l'<span class="text-red-italic">interactivité.</span>
+            </div>
+            <div class="anaphora-line">
+              Un <span class="text-red-italic">résultat immédiat.</span>
+            </div>
+          </div>
+          <p class="pillars-closing">
+            C'est exactement ce que tu vas intégrer dans ton produit avec AI CREATOR Studio.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- VISUEL 03 : VITRINE 2 EXEMPLES REELS A MANIPULER                    -->
+    <!-- =================================================================== -->
+    <section data-slice="03-demos-mijote-solde">
+      <div class="showcase-card">
+        <div class="eyebrow">PREUVE INTERACTIVE EN DIRECT</div>
+        <h2 class="showcase-title">
+          2 exemples réels à manipuler sur <span class="text-red">ton téléphone</span>
+        </h2>
+        <p class="showcase-sub">
+          Deux niches différentes, deux directions artistiques distinctes, conçues avec Claude Free (sans abonnement payant) et sans coder.
+        </p>
+
+        <div class="demos-stack">
+          <article class="demo-mini-card">
+            <div class="demo-mini-tags">
+              <span class="mini-tag">Cuisine</span>
+            </div>
+            <img
+              class="demo-mini-phone"
+              src="/demos/labo/assets/iphone18-mijote.png"
+              alt="Aperçu réel de Mijote sur iPhone"
+            />
+            <h3 class="demo-mini-name">Mijote</h3>
+            <p class="demo-mini-desc">
+              Recettes filtrables, menu de la semaine, liste de courses auto et mode cuisine avec minuteur.
+            </p>
+          </article>
+
+          <article class="demo-mini-card">
+            <div class="demo-mini-tags">
+              <span class="mini-tag">Budget</span>
+              <span class="mini-tag mini-tag--red">Inclus dans le cours</span>
+            </div>
+            <img
+              class="demo-mini-phone"
+              src="/demos/labo/assets/iphone18-solde.png"
+              alt="Aperçu réel de SOLDE. sur iPhone"
+            />
+            <h3 class="demo-mini-name">SOLDE.</h3>
+            <p class="demo-mini-desc">
+              Planificateur de budget FCFA / €, suivi des dépenses, simulation d'imprévus et score en direct.
+            </p>
+          </article>
+        </div>
+
+        <div class="showcase-cta-banner">
+          Clique sur les liens juste en dessous pour les tester en direct ↓
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- VISUEL 04 : CE QUE TU RECOIS (DEDIE)                                -->
+    <!-- =================================================================== -->
+    <section data-slice="04-contenu-inclus">
+      <div class="included-card">
+        <div class="eyebrow">VOICI TOUT CE QUE TU REÇOIS</div>
+        <h2 class="included-heading">
+          Commence dès la seconde où <span class="text-red">tu</span> t'inscris
+        </h2>
+
+        <ol class="included-list">
+          <li class="included-row">
+            <span class="included-num">01</span>
+            <div>
+              <strong class="included-title">3 modules &amp; 7 leçons pratiques <span class="nowrap">(~3&nbsp;h&nbsp;15)</span></strong>
+              <span class="included-desc">Leçons interactives écrites pas-à-pas (sans vidéo) avec captures d'écran réelles, prompts à copier en 1 clic et fichiers téléchargeables.</span>
+            </div>
+          </li>
+          <li class="included-row">
+            <span class="included-num">02</span>
+            <div>
+              <strong class="included-title">L'espace interactif AI CREATOR Studio</strong>
+              <span class="included-desc">Progression en direct, checklists à cocher et exercices guidés sur mobile ou ordinateur.</span>
+            </div>
+          </li>
+          <li class="included-row">
+            <span class="included-num">03</span>
+            <div>
+              <strong class="included-title">Le pack d'instructions Design pour Claude Free</strong>
+              <span class="included-desc">Pour générer des interfaces soignées sans abonnement payant et sans savoir coder.</span>
+            </div>
+          </li>
+          <li class="included-row">
+            <span class="included-num">04</span>
+            <div>
+              <strong class="included-title">Les 2 Prompts Maîtres prêts à copier</strong>
+              <span class="included-desc">Pour cadrer ta direction artistique puis générer ton produit interactif complet.</span>
+            </div>
+          </li>
+          <li class="included-row">
+            <span class="included-num">05</span>
+            <div>
+              <strong class="included-title">L'exemple complet livré : SOLDE. (FCFA / €)</strong>
+              <span class="included-desc">Voir concrètement comment un guide PDF de 20 pages devient un vrai planificateur de budget et d'objectifs.</span>
+            </div>
+          </li>
+          <li class="included-row">
+            <span class="included-num">06</span>
+            <div>
+              <strong class="included-title">Bonus 01 : Automatisation ManyChat (Facebook → Messenger)</strong>
+              <span class="included-desc">Tutoriel en 5 leçons pour transformer tes commentaires Facebook en conversations Messenger automatiques.</span>
+            </div>
+          </li>
+          <li class="included-row">
+            <span class="included-num">07</span>
+            <div>
+              <strong class="included-title">Bonus 02 : Marketing Library</strong>
+              <span class="included-desc">9 ressources marketing pratiques et 1 prompt d'analyse concurrentielle pour positionner ton offre.</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- VISUEL 05 : AVANT / APRES SOLDE. (DEDIE HD)                         -->
+    <!-- =================================================================== -->
+    <section data-slice="05-avant-apres-solde">
+      <div class="ba-wrap">
+        <div class="eyebrow">AVANT / APRÈS RÉEL</div>
+        <h2 class="ba-title">
+          Un exemple complet livré : le planificateur <span class="text-red">SOLDE.</span>
+        </h2>
+        <p class="ba-intro">
+          Regarde la différence concrète entre l'ebook PDF de 20 pages et le vrai produit interactif livré dans le cours :
+        </p>
+
+        <div class="ba-label">AVANT</div>
+        <div class="solde-stage">
+          <div class="solde-macbook">
+            <div class="solde-mac-lid">
+              <div class="macbook-notch" aria-hidden="true"><span class="macbook-cam"></span></div>
+              <div class="solde-mac-screen pdf-pc-viewer">
+                <div class="pdf-pc-bar">
+                  <span>SOLDE-EBOOK-BUDGET.pdf</span>
+                  <span>Page 17 / 20</span>
+                </div>
+                <div class="pdf-pc-sheet">
+                  <img
+                    src="/public/demos/assets/solde-pdf-fiche.png"
+                    alt="Page 17 de l'ebook PDF SOLDE"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="solde-mac-base"><div class="solde-mac-thumb"></div></div>
+          </div>
+
+          <div class="phone-frame">
+            <div class="phone-screen phone-screen--pdf">
+              <div class="phone-status">
+                <span>9:41</span>
+                <span class="phone-island" aria-hidden="true"></span>
+                <span>5G</span>
+              </div>
+              <div class="phone-pdf-meta">PDF · 20 pages</div>
+              <div class="phone-pdf-page">
+                <img
+                  src="/public/demos/assets/solde-pdf-cover.png"
+                  alt="Couverture de l'ebook PDF SOLDE sur mobile"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="ba-caption">
+          Un document PDF statique de 20 pages où ton client doit tout lire, sortir une calculatrice et remplir ses tableaux à la main.
+        </p>
+
+        <div class="ba-transition">et maintenant...</div>
+
+        <div class="ba-label">APRÈS</div>
+        <div class="solde-stage">
+          <div class="solde-macbook">
+            <div class="solde-mac-lid">
+              <div class="macbook-notch" aria-hidden="true"><span class="macbook-cam"></span></div>
+              <div class="solde-mac-screen">
+                <img
+                  src="/demos/chariow-v2/assets/solde-desktop-v2.png"
+                  alt="Écran ordinateur réel du planificateur SOLDE. corrigé"
+                />
+              </div>
+            </div>
+            <div class="solde-mac-base"><div class="solde-mac-thumb"></div></div>
+          </div>
+
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <div class="phone-status">
+                <span>9:41</span>
+                <span class="phone-island" aria-hidden="true"></span>
+                <span>5G</span>
+              </div>
+              <img
+                class="phone-app-img"
+                src="/demos/chariow-v2/assets/solde-mobile-v2.png"
+                alt="Écran mobile réel du planificateur SOLDE. corrigé en FCFA"
+              />
+            </div>
+          </div>
+        </div>
+        <p class="ba-caption">
+          Le vrai planificateur SOLDE. (FCFA / €) livré dans le cours sur ordinateur et téléphone : score /100 en direct, simulation d'imprévu, sauvegarde locale et verrou d'accès par code.
+        </p>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- VISUEL 06 : POUR QUI + FAQ ENRICHIE                                 -->
+    <!-- =================================================================== -->
+    <section data-slice="06-pour-qui-et-faq">
+      <div class="card-stack">
+        <div class="fit-card">
+          <h2 class="fit-title">
+            Ce programme est fait <span class="text-red">pour toi</span> si...
+          </h2>
+          <ul class="fit-list">
+            <li class="fit-item">
+              <span class="fit-dash" aria-hidden="true">-</span>
+              <span>Tu veux lancer ton premier produit digital à partir d'une simple idée, hors du marché saturé des ebooks classiques.</span>
+            </li>
+            <li class="fit-item">
+              <span class="fit-dash" aria-hidden="true">-</span>
+              <span>Tu vends déjà des PDF ou formations et tu veux élever la présentation et la valeur perçue de ton catalogue.</span>
+            </li>
+            <li class="fit-item">
+              <span class="fit-dash" aria-hidden="true">-</span>
+              <span>Tu veux bâtir ton outil avec Claude Free (sans abonnement payant), sans coder, et le livrer proprement sur Chariow.</span>
+            </li>
+          </ul>
+
+          <h3 class="fit-subtitle">
+            Ce programme <span class="text-red">n'est PAS fait pour toi</span> si...
+          </h3>
+          <ul class="fit-list">
+            <li class="fit-item">
+              <span class="fit-dash" aria-hidden="true">×</span>
+              <span>Tu cherches un cours complet de publicité payante : le studio couvre la conception, le design, les tests et la livraison.</span>
+            </li>
+            <li class="fit-item">
+              <span class="fit-dash" aria-hidden="true">×</span>
+              <span>Tu attends des ventes automatiques sans présenter ton offre à ton audience.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="faq-card">
+          <div class="eyebrow">F A Q · QUESTIONS FRÉQUENTES</div>
+          <div class="faq-list">
+            <article class="faq-item">
+              <h3 class="faq-q">Ordinateur ou téléphone&nbsp;?</h3>
+              <p class="faq-a">
+                Leçons consultables sur mobile ou PC. Un ordinateur est recommandé pour construire, tester et publier confortablement.
+              </p>
+            </article>
+            <article class="faq-item">
+              <h3 class="faq-q">Abonnement Claude payant ou code requis&nbsp;?</h3>
+              <p class="faq-a">
+                Non. La méthode fonctionne avec Claude Free (sans abonnement payant) et sans coder, par étapes courtes pour gérer les limites de messages.
+              </p>
+            </article>
+            <article class="faq-item">
+              <h3 class="faq-q">Comment obtenir de vraies photos soignées (comme sur Mijote) avec Claude Free&nbsp;?</h3>
+              <p class="faq-a">
+                Claude conçoit toute l'interface, la mise en page et le design. Tu y intègres ensuite tes propres visuels ou des photos libres haute définition en quelques clics.
+              </p>
+            </article>
+            <article class="faq-item">
+              <h3 class="faq-q">Hébergement, sauvegarde et protection&nbsp;?</h3>
+              <p class="faq-a">
+                Mise en ligne gratuite (0 frais mensuels). Verrou d'accès par code côté navigateur (protection dissuasive adaptée aux produits digitaux individuels, sans serveur payant). Sauvegarde locale sur l'appareil du client + fonction d'export/import de sauvegarde (comme dans SOLDE.) pour ne rien perdre en changeant d'appareil.
+              </p>
+            </article>
+            <article class="faq-item">
+              <h3 class="faq-q">Sans PDF prêt ou hors Chariow&nbsp;?</h3>
+              <p class="faq-a">
+                Une simple idée suffit dès le Module 01. L'outil final se livre sur Chariow, Maketou, Gumroad ou Systeme.io.
+              </p>
+            </article>
+            <article class="faq-item">
+              <h3 class="faq-q">Quand est-ce que je reçois mon accès&nbsp;?</h3>
+              <p class="faq-a">
+                Automatiquement 24h/24 juste après paiement : Guide d'Accès et code personnel à 6 chiffres envoyés par e-mail (vérifie tes spams).
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- VISUEL 07 : OFFRE 14 900 FCFA + SUPPORT 7 JOURS + CONCLUSION        -->
+    <!-- =================================================================== -->
+    <section data-slice="07-tarif-support-conclusion">
+      <div class="card-stack">
+        <div class="offer-card">
+          <div class="eyebrow">INVESTISSEMENT</div>
+          <p class="offer-intro">Accès complet à AI CREATOR Studio</p>
+
+          <div class="price-old-row">
+            <span class="price-old">24 900 FCFA</span>
+            <span class="price-badge">Tarif de lancement</span>
+          </div>
+
+          <div class="price-main">14 900 FCFA</div>
+
+          <p class="offer-auto-note">
+            Tarif lancement déjà appliqué : aucun code promo requis.
+          </p>
+
+          <p class="offer-pay">
+            Paiement unique. Accès à vie. Aucun abonnement caché. Accès envoyé automatiquement 24h/24 juste après paiement.
+          </p>
+          <p class="offer-country-note">
+            Choisis ton pays en haut de page pour afficher tes moyens de paiement locaux (Mobile Money ou carte bancaire).
+          </p>
+        </div>
+
+        <div class="guarantee-card">
+          <div class="eyebrow">SUPPORT &amp; DÉBLOCAGE 7 JOURS</div>
+          <h3 class="guarantee-title">Tu ne restes jamais bloqué sur ton premier prototype</h3>
+          <p class="guarantee-copy">
+            Si tu coinces sur une étape technique ou sur la génération de ton premier produit dans les 7 jours suivant ton inscription, envoie ton avancement sur WhatsApp : notre équipe te débloque concrètement pour que ton outil sorte proprement.
+          </p>
+          <span class="guarantee-wa">Support WhatsApp : +229 01 61 90 52 59</span>
+          <p class="guarantee-wa-cta">
+            Clique sur le lien WhatsApp juste en dessous pour nous écrire en 1 tap ↓
+          </p>
+        </div>
+
+        <div class="closing-card">
+          <h2 class="closing-title">
+            Maintenant, crée ton prochain produit interactif
+          </h2>
+          <p class="closing-lead">
+            Tu penses depuis longtemps à lancer un produit qui sort du lot. Il est temps de passer de l'idée à un outil concret.
+          </p>
+          <div class="closing-beats">
+            <div>Un produit que ton audience a hâte d'acheter.</div>
+            <div>Un produit qu'elle utilise vraiment jusqu'au bout.</div>
+            <div>Et un produit que tu seras fier de lancer.</div>
+          </div>
+          <p class="closing-sign">À tout de suite à l'intérieur&nbsp;!</p>
+          <div class="closing-brand">AI CREATOR Studio</div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
